@@ -1,0 +1,2 @@
+backend_image= 143737854067.dkr.ecr.eu-north-1.amazonaws.com/flask-backend-repo:1778490146
+frontend_image= 143737854067.dkr.ecr.eu-north-1.amazonaws.com/express-frontend-repo:1778490146
